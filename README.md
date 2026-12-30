@@ -1,5 +1,7 @@
 # Turn a pile of receipt photos into a spreadsheet, and check it
 
+[中文版](中文版/说明.md)
+
 You have a folder of receipt photos and need a table with date, store, tax and total. An AI assistant can read them for you in a minute or two. It also gets a few wrong, and the wrong ones look fine. This lesson does both halves: the reading and the checking. You do not need to code.
 
 ![The checking page: a list of receipts, the photo in the middle, the numbers on the right](images/check-page.png)
@@ -40,7 +42,7 @@ I made the receipts myself, so I know every correct number. One run each, with C
 What I learned:
 
 - **You do not need a clever prompt to read clear photos.** One sentence did it. The longer text is there so that every photo gets a row, the columns are always the same, and unclear cells stay empty.
-- **A sum that adds up proves nothing.** Five times the AI got an amount wrong on a bad photo. All five times subtotal plus tax still matched the total. One receipt says 144.74. The AI wrote 145.74, with a tax that fitted.
+- **A sum that adds up proves nothing.** In these two runs the AI got the amounts of five bad photos wrong. All five times subtotal plus tax still matched the total. One receipt says 144.74. The AI wrote 145.74, with a tax that fitted.
 - **It usually warns you, but not always.** In both runs it read one date as the 10th instead of the 18th and said nothing.
 
 So look at the photo, not only at the warnings. A run of 3 against 5 is too small to say that my text is better than one sentence.
