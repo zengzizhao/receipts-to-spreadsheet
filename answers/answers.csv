@@ -1,0 +1,15 @@
+﻿file,date,store,category,currency,subtotal,tax,tip,total,trap
+IMG_2041.jpg,2026-06-14,Maple & Rye Grocery,Groceries,USD,20.80,0.32,0.00,21.12,none
+IMG_2042.jpg,2026-06-15,Tin Cup Diner,Meals,USD,33.25,2.74,7.00,42.99,handwritten tip changes the total
+IMG_2043.jpg,2026-06-17,Fox Creek Fuel,Fuel,USD,,,0.00,39.72,no tax line
+IMG_2044.jpg,2026-06-18,Brightnail Hardware,Supplies,USD,33.70,2.70,0.00,36.40,cash given is larger than the total
+IMG_2045.jpg,2026-06-20,Paper Lantern Office,Office supplies,USD,71.10,5.87,0.00,76.97,faded ink
+IMG_2046.jpg,2026-06-14,Maple & Rye Grocery,Groceries,USD,20.80,0.32,0.00,21.12,second photo of IMG_2041
+IMG_2047.jpg,2026-06-22,Paper Lantern Office,Office supplies,USD,-13.79,-1.14,0.00,-14.93,refund
+IMG_2048.jpg,2026-07-04,Café Lindenhof,Meals,EUR,13.03,2.47,0.00,15.50,"euros, comma decimals, day first"
+IMG_2049.jpg,2026-07-14,City Lot Parking,Parking,USD,,,0.00,18.00,photo is sideways
+IMG_2050.jpg,,Mossy Oak Garden Co,Supplies,USD,30.95,2.48,0.00,33.43,date can be March 4 or April 3
+IMG_2051.jpg,2026-07-16,Quickstitch Alterations,Services,USD,56.00,,,,"bottom is cut off, total is missing"
+IMG_2052.jpg,2026-07-18,Pine Street Pharmacy,Health,USD,20.90,1.36,0.00,22.26,crumpled and blurry
+IMG_2053.jpg,2026-07-19,Northgate Electronics,Equipment,USD,47.49,3.92,0.00,51.41,paid with two cards
+IMG_2054.jpg,,,,,,,,,"a menu, not a receipt"
