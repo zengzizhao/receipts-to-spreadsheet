@@ -1,0 +1,23 @@
+Turn the receipt photos in this folder into one table and save it as receipts.csv.
+
+Open and look at every photo yourself. Do not guess from the file name.
+
+Write one row for every photo, even if it is a duplicate or not a receipt. Use these columns, in this order:
+
+file,date,store,category,currency,subtotal,tax,tip,total,check
+
+How to fill them in:
+- file: the exact file name of the photo.
+- date: the purchase date as YYYY-MM-DD. If the date could be read two ways, such as 05/08, leave it empty and give both readings in "check". The country, the language and the other text on the receipt may settle it.
+- category: one of Meals, Groceries, Fuel, Parking, Travel, Office supplies, Supplies, Equipment, Services, Health, Other.
+- currency: a three-letter code such as USD or EUR.
+- subtotal: the amount before tax and tip, after discounts.
+- total: what was finally paid, including a handwritten tip. It is not the cash handed over, and not only one card when the bill was split.
+- Write amounts as plain numbers with a point: 15.50. Refunds are negative.
+- If tax or tip is not on the receipt, leave the cell empty. Do not work it out.
+
+When something is cut off, faded or unreadable, leave that cell empty. An empty cell is better than a guess. Never calculate a missing number to make the sum fit.
+
+Use "check" to tell me, in a few words, what a person should look at: a number you are not sure of, two photos of the same receipt (name the other file), a photo that is not a receipt. Leave it empty when everything is clear.
+
+After saving, read receipts.csv again and compare every row with its photo once more. Then tell me how many photos there are, how many rows you wrote, and which rows need my attention. Do not change, move or delete the photos.
